@@ -84,8 +84,8 @@
     "heartbeat",
     "schedule",
     "automation",
-    "推送",
-    "dsh插件"
+    "\u63a8\u9001",
+    "dsh\u63d2\u4ef6"
   ],
   "engines": {
     "node": ">=20"
@@ -94,10 +94,16 @@
     "@deepseek-ai/schemastery": "*"
   },
   "dependencies": {
-    "qrcode": "^1.5.4"
+    "qrcode": "^1.5.4",
+    "dsh-update-kit": "^0.1.0"
   },
   "scripts": {
     "test": "node test.js",
-    "release": "git pull origin main && npm publish"
+    "release": "git pull origin main && npm publish",
+    "build": "node scripts/build.mjs",
+    "prepublishOnly": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }
