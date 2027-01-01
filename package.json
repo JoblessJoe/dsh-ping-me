@@ -95,7 +95,7 @@
   },
   "dependencies": {
     "qrcode": "^1.5.4",
-    "dsh-update-kit": "^0.1.1"
+    "dsh-update-kit": "^0.1.2"
   },
   "scripts": {
     "test": "node test.js",
